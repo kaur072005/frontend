@@ -11,7 +11,7 @@ function App() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const res = await fetch("https://backend-2-s9tj.onrender.com/api/users", {
+    const res = await fetch("https://backend-2-s9tj.onrender.com/api/form", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(formData),
